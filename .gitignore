@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large local datasets (download separately per README.md)
+data/
+*.zip
+*.tar.gz
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
